@@ -14,10 +14,10 @@
 
 </head>
 <body>
-  
+<div id="google_translate_element" aria-hidden="true"></div>
 <header>
     <nav class="navbar">
-        <a href="#accueil" class="logo">Warren Kenji LELACK</a>
+        <a href="#accueil" class="logo">Warren Kenji <span style="color: #1D4ED8">LELACK</span></a>
 
         <button class="menu-btn" id="menuBtn" aria-label="Ouvrir le menu">☰</button>
 
@@ -52,9 +52,9 @@
             </div>
         </div>
 
-        <section class="profil">
-            <img src="images/MOI.jpeg" alt="Warren Kenji Lelack" class="profil-image">
-        </section>
+        <div class="hero-portrait" aria-label="Portrait de Warren Kenji Lelack">
+            <img src="images/portrait-hero.png" alt="Portrait de Warren Kenji Lelack" class="hero-portrait-image">
+        </div>
      </section>
 
    
@@ -63,10 +63,10 @@
         <h2>À propos</h2>
         <div class="about">
             <p>
-                Je m'appelle Warren Kenji LELACK et je suis étudiant en
-                informatique appliquée. Je m'intéresse principalement au
-                développement logiciel, tout en développant progressivement
-                mes compétences dans les réseaux informatiques et les systèmes.
+                 Je m'appelle <strong>Warren Kenji LELACK</strong> et je suis étudiant en
+                informatique appliquée. Je m'intéresse principalement aux
+                réseaux informatiques et les systèmes, tout en explorant le developpement logiciel et
+                les domaines de la cybersécurité.
             </p>
             <p>
                 J'aime apprendre à travers des projets concrets et expérimenter
@@ -75,6 +75,10 @@
                 afin de construire progressivement mon profil
                 professionnel dans le domaine de l'informatique.
             </p>
+
+            <section class="profil">
+                <img src="images/MOI.jpeg" alt="Warren Kenji Lelack" class="profil-image">
+            </section>
         </div>
     </section>
 
@@ -88,7 +92,7 @@
                     <img src="https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white" alt="Python" />
                     <img src="https://img.shields.io/badge/C-gray?logo=c&logoColor=white" alt="C" />
                     <img src="https://img.shields.io/badge/C%2B%2B-00599C?logo=c%2B%2B&logoColor=white" alt="C++" />
-                    <img src="https://img.shields.io/badge/C%23-777BAA?logo=csharp&logoColor=white" alt="C#" />
+                    <img src="https://img.shields.io/badge/C%23-512BD4?style=flat-square&logo=c%2B%2B&logoColor=white" alt="C#" />
                     <img src="https://img.shields.io/badge/Bash-000000?logo=gnubash&logoColor=white" alt="Bash" />
                 </p>
             </article>
@@ -118,9 +122,16 @@
                     <img src="https://img.shields.io/badge/Cisco-1BA0D1?logo=cisco&logoColor=white" alt="Cisco" />
                     <img src="https://img.shields.io/badge/Wireshark-1679A7?logo=wireshark&logoColor=white" alt="Wireshark" />
                     <img src="https://img.shields.io/badge/TCP%2FIP-green?logo=internetexplorer&logoColor=white" alt="TCP/IP" />
-                    <img src="https://img.shields.io/badge/R%C3%A9seaux-2F80ED?logo=networkx&logoColor=white" alt="Réseaux" />
                 </p>
             </article>
+
+            <article class="card">
+                <h3>Bases de données</h3>
+                <p>
+                    <img src="https://img.shields.io/badge/MySQL-4479A1?logo=mysql&logoColor=white" alt="MySQL" />
+                    <img src="https://img.shields.io/badge/PostgreSQL-4169E1?logo=postgresql&logoColor=white" alt="PostgreSQL" />
+                    <img src="https://img.shields.io/badge/SQL%20Server-CC2927?logo=microsoftsqlserver&logoColor=white" alt="SQL Server" />
+                </p>
             </article>
         </div>
     </section>
@@ -134,35 +145,24 @@
                 <h3>BoutiquePOS</h3>
                 <p>
                     Application de gestion de caisse réalisée en C# Windows Forms
-                    avec une base de données.
+                    avec une base de données. (En suspend)
                 </p>
-                <p class="technologies">C# · Windows Forms · SQL</p>
-                <a href="https://github.com/lelackwarren-ui/BoutiquePOS" target="_blank" rel="noopener">Voir sur GitHub</a>
+                <p class="technologies">C# · Windows Forms · Server SQL</p>
+                <a href="https://github.com/lelackwarren-ui/BoutiquePOS" target="_blank" rel="noopener" title="Cliquez pour voir sur GitHub">Voir sur GitHub</a>
             </article>
 
             <article class="project">
                 <img src="images\Projets\WhatsApp Image 2026-10-24 at 12.09.12.jpeg" alt="Gestion des salaires" style="width: 100%; height: 180px; object-fit: cover; border-radius: 10px; margin-bottom: 1rem;">
-                <h3>Répartition salaire</h3>
+                <h3>Géstion de Salaire</h3>
                 <p>
                     Application permettant de gérer un salaire et de suivre
                     différentes catégories de dépenses.
                 </p>
-                <p class="technologies">C# · Windows Forms · Base de données</p>
-                <a href="https://github.com/lelackwarren-ui/Repartition_Salaire" target="_blank" rel="noopener">Voir sur GitHub</a>
+                <p class="technologies">C# · Windows Forms · Server SQL</p>
+                <a href="https://github.com/lelackwarren-ui/Repartition_Salaire" target="_blank" rel="noopener" title="Cliquez pour voir sur GitHub ">Voir sur GitHub</a>
             </article>
 
-            <article class="project">
-                <img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=900&q=80" alt="Plateforme d'apprentissage" style="width: 100%; height: 180px; object-fit: cover; border-radius: 10px; margin-bottom: 1rem;">
-                <h3>CodeMaster</h3>
-                <p>
-                    Projet de plateforme d'apprentissage destinée à présenter
-                    des cours et des ressources en programmation.
-                </p>
-                <p class="technologies">HTML · CSS · JavaScript</p>
-                <a href="https://github.com/lelackwarren-ui/CodeMaster" target="_blank" rel="noopener">Voir sur GitHub</a>
-            </article>
-
-            <article class="project">
+            <!-- <article class="project">
                 <img src="https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=900&q=80" alt="Laboratoire réseau" style="width: 100%; height: 180px; object-fit: cover; border-radius: 10px; margin-bottom: 1rem;">
                 <h3>Network Lab</h3>
                 <p>
@@ -170,63 +170,43 @@
                     et de la découverte de machines.
                 </p>
                 <p class="technologies">Cisco · Wireshark · Linux</p>
-                <a href="https://github.com/lelackwarren-ui/Network-Lab" target="_blank" rel="noopener">Voir sur GitHub</a>
-            </article>
+                <a href="https://github.com/lelackwarren-ui/Network-Lab" target="_blank" rel="noopener" title="Cliquez pour voir sur GitHub">Voir sur GitHub</a>
+            </article> 
 
             <article class="project">
-                <img src="https://images.unsplash.com/photo-1515879218367-8466d910aaa4?auto=format&fit=crop&w=900&q=80" alt="Système W-Tech OS" style="width: 100%; height: 180px; object-fit: cover; border-radius: 10px; margin-bottom: 1rem;">
-                <h3>W-Tech OS</h3>
+                <img src="images/Projets/Nutriscore.jpg" alt="Yaourt et céréales pour NutriSmart" style="width: 100%; height: 180px; object-fit: cover; border-radius: 10px; margin-bottom: 1rem;">
+                <h3>NutriSmart (En cours)</h3>
                 <p>
-                    Un mini système dédié à la gestion réseau, au Bluetooth et à l'accès
-                    rapide aux services système.
+                    Application Web visant à présenter les valeurs Nutri-score des produits
+                    disponibles à Maurice afin d’aider les utilisateurs à mieux comprendre leur qualité nutritionnelle.
                 </p>
-                <p class="technologies">C++ · Réseau · Bluetooth . ESP-32</p>
-                <a href="https://github.com/lelackwarren-ui/W-Tech-OS" target="_blank" rel="noopener">Voir sur GitHub</a>
-            </article>
+                <p class="technologies">HTML · CSS · JavaScript · API . PHP . PostgreSQL</p>
+                <a href="https://github.com/lelackwarren-ui/NutriSmart" target="_blank" rel="noopener" title="Cliquez pour voir sur GitHub">Voir sur GitHub</a>
+            </article> -->
 
             <article class="project">
-                <img src="https://images.unsplash.com/photo-1555949963-aa79dcee981c?auto=format&fit=crop&w=900&q=80" alt="Projet simple en C#" style="width: 100%; height: 180px; object-fit: cover; border-radius: 10px; margin-bottom: 1rem;">
-                <h3>Projet simple en C#</h3>
+                <img src="images/Projets/WScan.jpeg" alt="Scanner de sécurité sans fil" style="width: 100%; height: 180px; object-fit: cover; border-radius: 10px; margin-bottom: 1rem;">
+                <h3>Wireless-Security-Scanner</h3>
                 <p>
-                    Une application C# simple pour gérer une petite liste d’articles,
-                    ajouter, modifier et supprimer des éléments rapidement.
+                    Scanner de sécurité sans fil réalisé pour ESP32-WROOM, permettant
+                    d'analyser les réseaux sans fil et d’évaluer leur exposition.
                 </p>
-                <p class="technologies">C# · WinForms · .NET</p>
-                <a href="https://github.com/lelackwarren-ui/StockFlow" target="_blank" rel="noopener">Voir sur GitHub</a>
+                <p class="technologies">ESP32-WROOM · ESP-IDF · C · CMake</p>
+                <a href="https://github.com/lelackwarren-ui/Wireless-Security-Scanner" target="_blank" rel="noopener" title="Cliquez pour voir sur GitHub">Voir sur GitHub</a>
             </article>
 
             <article class="project">
-                <img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=900&q=80" alt="Plateforme de quiz" style="width: 100%; height: 180px; object-fit: cover; border-radius: 10px; margin-bottom: 1rem;">
-                <h3>QuizMaster</h3>
-                <p>
-                    un site de quiz interactif permettant d'évaluer les connaissances sur
-                    plusieurs thématiques avec score et classement.
-                </p>
-                <p class="technologies">HTML · CSS · JavaScript</p>
-                <a href="https://github.com/lelackwarren-ui/QuizMaster" target="_blank" rel="noopener">Voir sur GitHub</a>
-            </article>
-
-            <article class="project">
-                <img src="https://images.unsplash.com/photo-1504384308090-c894fdcc538d?auto=format&fit=crop&w=900&q=80" alt="Application météo" style="width: 100%; height: 180px; object-fit: cover; border-radius: 10px; margin-bottom: 1rem;">
+                <img src="images/Projets/Global-Meteo.jpg" alt="Application météo" style="width: 100%; height: 180px; object-fit: cover; border-radius: 10px; margin-bottom: 1rem;">
                 <h3>Global Meteo</h3>
                 <p>
                     Dashboard météo avec prévisions, conditions actuelles et recherche
                     par ville, développée pour une utilisation simple.
                 </p>
                 <p class="technologies">HTML · CSS · API · JavaScript</p>
-                <a href="https://github.com/lelackwarren-ui/Weather-Watch" target="_blank" rel="noopener">Voir sur GitHub</a>
+                <a href="https://github.com/lelackwarren-ui/Global-Meteo" target="_blank" rel="noopener" title="Cliquez pour voir sur GitHub">Voir sur GitHub</a>
             </article>
 
-            <article class="project">
-                <img src="https://images.unsplash.com/photo-1552664730-d307ca884978?auto=format&fit=crop&w=900&q=80" alt="Gestion de tâches" style="width: 100%; height: 180px; object-fit: cover; border-radius: 10px; margin-bottom: 1rem;">
-                <h3>TaskPilot</h3>
-                <p>
-                    Outil de gestion des tâches et des priorités avec suivi de progression,
-                    rappel et organisation quotidienne.
-                </p>
-                <p class="technologies">Python · Tkinter · SQLite</p>
-                <a href="https://github.com/lelackwarren-ui/TaskPilot" target="_blank" rel="noopener">Voir sur GitHub</a>
-            </article>
+            
         </div>
     </section>
 
@@ -264,16 +244,16 @@
             <div class="timeline-item">
                 <span>02</span>
                 <div>
-                    <h3>Développement logiciel</h3>
-                    <p>Création de petits projets en plusieurs langages.</p>
+                    <h3>Réseaux</h3>
+                    <p>Découverte de TCP/IP, Cisco, Wireshark et de l'analyse réseau.</p>
                 </div>
             </div>
 
             <div class="timeline-item">
                 <span>03</span>
                 <div>
-                    <h3>Réseaux</h3>
-                    <p>Découverte de TCP/IP, Cisco, Wireshark et de l'analyse réseau.</p>
+                    <h3>Développement logiciel</h3>
+                    <p>Création de petits projets en plusieurs langages.</p>
                 </div>
             </div>
 
@@ -305,42 +285,42 @@
       <i class="fab fa-github"></i>
       <h3>GitHub</h3>
       <p>@lelackwarren-ui</p>
-      <button><a href="https://github.com/lelackwarren-ui/" target="_blank">Visiter</a></button>
+      <button><a href="https://github.com/lelackwarren-ui/" target="_blank" title="Cliquez pour visiter">Visiter</a></button>
     </div>
 
     <div class="social-card tiktok">
     <i class="fab fa-tiktok"></i>
       <h3>TikTok</h3>
       <p>💻W-tech🌐</p>
-      <button><a href="https://www.tiktok.com/@lwkwarren0" target="_blank">Visiter</a></button>
+      <button><a href="https://www.tiktok.com/@lwkwarren0" target="_blank" title="Cliquez pour visiter">Visiter</a></button>
     </div>
 
     <div class="social-card facebook">
       <i class="fab fa-facebook"></i>
       <h3>Facebook</h3>
       <p>💻W-tech🌐</p>
-      <button><a href="https://www.facebook.com/profile.php?id=61579237553534" target="_blank">Visiter</a></button>
+      <button><a href="https://www.facebook.com/profile.php?id=61579237553534" target="_blank" title="Cliquez pour visiter">Visiter</a></button>
     </div>
 
     <div class="social-card instagram">
     <i class="fab fa-instagram"></i>
       <h3>Instagram</h3>
       <p>💻W-tech🌐</p>
-      <button><a href="https://www.instagram.com/w_tech11/" target="_blank">Visiter</a></button>
+      <button><a href="https://www.instagram.com/w_tech11/" target="_blank" title="Cliquez pour visiter">Visiter</a></button>
     </div>
 
     <div class="social-card youtube">
       <i class="fab fa-youtube"></i>
       <h3>YouTube</h3>
       <p>💻W-tech🌐</p>
-      <button><a href="https://www.youtube.com/@w-tech-h6u" target="_blank">Visiter</a></button>
+      <button><a href="https://www.youtube.com/@w-tech-h6u" target="_blank" title="Cliquez pour visiter">Visiter</a></button>
     </div>
 
     <div class="social-card linkedin">
       <i class="fab fa-linkedin"></i>
       <h3>LinkedIn</h3>
       <p>@lelackwarren</p>
-      <button><a href="https://www.linkedin.com/in/warren-kenji-lelack-6ab391380/" target="_blank">Visiter</a></button>
+      <button><a href="https://www.linkedin.com/in/warren-kenji-lelack-6ab391380/" target="_blank" title="Cliquez pour visiter">Visiter</a></button>
     </div>
 
   </div>
@@ -360,16 +340,16 @@
             </a>
         </div>
 
-        <div class="contact-item" style="flex: 1 1 220px; min-width: 220px; background: #f5f5f5; border: 1px solid #ddd; border-radius: 14px; padding: 1rem; text-align: center; box-shadow: 0 4px 10px rgba(0,0,0,0.05);">
-            <a href="https://wa.me/33700000000" target="_blank" style="text-decoration: none; color: #1f1f1f; display: block;">
+        <div class="contact-item" style="flex: 1 1 220px; min-width: 220px; color : black; background: #f5f5f5; border: 1px solid #ddd; border-radius: 14px; padding: 1rem; text-align: center; box-shadow: 0 4px 10px rgba(0,0,0,0.05);">
+           
                 <i class="fab fa-whatsapp" style="font-size: 2rem; color: #25d366; margin-bottom: 0.5rem;"></i>
                 <h3 style="margin: 0.5rem 0; font-size: 1.1rem;">WhatsApp</h3>
                 <p style="margin: 0;">+230 5518 0137</p>
-            </a>
+           
         </div>
 
         <div class="contact-item" style="flex: 1 1 220px; min-width: 220px; background: #f5f5f5; border: 1px solid #ddd; border-radius: 14px; padding: 1rem; text-align: center; box-shadow: 0 4px 10px rgba(0,0,0,0.05);">
-            <a href="https://teams.microsoft.com/" target="_blank" style="text-decoration: none; color: #1f1f1f; display: block;">
+            <a href="https://teams.microsoft.com/" target="_blank" style="text-decoration: none; color: #1f1f1f; display: block;" title="Cliquez pour visiter Microsoft Teams">
                 <i class="fab fa-microsoft" style="font-size: 2rem; color: #5c6bc0; margin-bottom: 0.5rem;"></i>
                 <h3 style="margin: 0.5rem 0; font-size: 1.1rem;">Microsoft Teams</h3>
                 <p style="margin: 0;">Contact via Teams E-mail : lelackwarren@gmail.com</p>
@@ -385,5 +365,36 @@
 </footer>
 
 <script src="js/script.js"></script>
+<script>
+        // Traduit automatiquement la page en anglais si la langue du système n'est pas le français.
+        document.documentElement.lang = "fr";
+
+        const systemLanguage = (navigator.languages && navigator.languages[0])
+            || navigator.language
+            || "fr";
+
+        if (!systemLanguage.toLowerCase().startsWith("fr")) {
+            document.cookie = "googtrans=/fr/en; path=/";
+        } else {
+            document.cookie = "googtrans=/fr/fr; path=/";
+        }
+
+        function googleTranslateElementInit() {
+            new google.translate.TranslateElement({
+                pageLanguage: "fr",
+                includedLanguages: "en",
+                autoDisplay: false
+            }, "google_translate_element");
+        }
+    </script>
+    <script src="https://translate.google.com/translate_a/element.js?cb=googleTranslateElementInit"></script>
+    <style>
+        #google_translate_element,
+        .goog-te-banner-frame,
+        .goog-te-gadget-icon {
+            display: none !important;
+        }
+        body { top: 0 !important; }
+    </style>
 </body>
 </html>
